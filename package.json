@@ -1,0 +1,59 @@
+{
+  "name": "parry",
+  "version": "0.2.0",
+  "description": "Small, zero-dep resilience primitives for TypeScript: retry, circuit breaker, rate limit, timeout, bulkhead. Compose them when you need to.",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "bench": "vitest bench --run",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "keywords": [
+    "resilience",
+    "retry",
+    "circuit-breaker",
+    "rate-limit",
+    "bulkhead",
+    "timeout",
+    "typescript"
+  ],
+  "author": "your-name <you@example.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/your-name/parry.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-name/parry/issues"
+  },
+  "homepage": "https://github.com/your-name/parry#readme",
+  "devDependencies": {
+    "@types/node": "^20.12.7",
+    "tsup": "^8.0.2",
+    "typescript": "^5.4.5",
+    "vitest": "^1.6.0"
+  }
+}
