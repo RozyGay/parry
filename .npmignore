@@ -1,0 +1,10 @@
+src
+test
+examples
+tsup.config.ts
+vitest.config.ts
+tsconfig.json
+.gitignore
+.github
+coverage
+*.log
